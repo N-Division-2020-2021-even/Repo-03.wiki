@@ -7,7 +7,8 @@ _**__**PROBLEM DEFINATION;**__**_
  |1| What kind of surface is it supposed to clean?| => Table Top.| Objective|
  |2| Is it battery operated? Or can it utilize power from wall sockets??| => Power from wall sockets.| Objective.|
  |3| Should the machine be fixed or portable?| => Fixed but removable.| Function. |
- |4| What should be the size and dimension of the machine ?|=> As small as possible.| Constraint.|
+ |4| What should be the size of the machine ?|=> As small as possible.| Constraint.|
+ |5| What should be the dimension of the machine?|=>1x1 feet.| Constraint.|
  |5|  How do you want to operate the machine?? | => Manually.| Objective| 
  |6| What is the price that you are willing to pay?| => As cheaper as possible. |Constraint.|
  |7| How long do you want the cleaning brushes to last?| => 1 year durability.| Function. |
@@ -20,4 +21,4 @@ _**__**PROBLEM DEFINATION;**__**_
 
 **PROBLEM DEFINATION=>**
 
-Design a wiping machine by the application of automation and mechatronics for wiping table tops. Taking into consideration the features and constraints described by the client, the machine should be operated by a button & manually controlled. It should be easily attachable and detachable from the table with minimal weight & dimensions 2x3 feet, thus occupying minimal space and weighing little. In addition to this, it should detect obstacles and stop; indicate when the task  is done.
+Design a wiping machine by the application of automation and mechatronics for wiping table tops. Taking into consideration the features and constraints described by the client, the machine should be operated by a button & manually controlled. It should be easily attachable and detachable from the table with minimal weight & dimensions 1x1 feet, thus occupying minimal space and weighing little. In addition to this, it should detect obstacles and stop; indicate when the task  is done.
