@@ -38,4 +38,5 @@ _**__**PROBLEM DEFINITION;**__**_
 
 **PROBLEM DEFINITION=>**
 
-Design a wiping machine for wiping table tops. Taking into consideration the features and constraints described by the client, the machine should be operated by a button & manually controlled. It should be easily attachable and detachable from the table with minimal weight & dimensions 1x1 feet, thus occupying minimal space and weighing little. In addition to this, it should detect obstacles and stop; should complete the work with high efficiency and indicate when the task  is done.
+ Design and plan a wiping machine for wiping table tops . The machine should be operated by a button, manually controlled and  powered by a wall socket. It should be easily attachable and detachable from the table. The weight of the machine should be minimum. The machine should occupy less than 1/8th (0.75 sqft) of table surface.
+The cost of the machine should be feasible. The machine should feature dry wiping . The machine should clean as soon as possible . The brushes must have at least 1 yr durability . In addition to this , it should indicate when the task is done and it should detect obstacles and stop.
