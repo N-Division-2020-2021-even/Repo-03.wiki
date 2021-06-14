@@ -27,7 +27,7 @@ _**__**PROBLEM DEFINITION;**__**_
 
 **List of functions**
  1.The machine should be fixed to the table and easily detachable.
-|2| The durability of wiping material should be 1 year.
+ 2.The durability of wiping material should be 1 year.
 |3| It should feature obstacle detection.
 |4| The machine should feature dry cleaning.
 
