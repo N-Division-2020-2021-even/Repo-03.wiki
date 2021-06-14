@@ -1,4 +1,4 @@
-_**__**PROBLEM DEFINATION;**__**_
+_**__**PROBLEM DEFINITION;**__**_
 ***
 
 # **O/F/C Table => **        
