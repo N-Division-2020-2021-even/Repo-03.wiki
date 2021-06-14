@@ -19,6 +19,6 @@ _**__**PROBLEM DEFINITION;**__**_
  |12| How efficiently do you want the machine to work?| => High efficiency to clean the table. | Objective.|
  |13| Do you want it to indicate the completion of work??| => Yes. | Function. |
 
-**PROBLEM DEFINATION=>**
+**PROBLEM DEFINITION=>**
 
 Design a wiping machine by the application of automation and mechatronics for wiping table tops. Taking into consideration the features and constraints described by the client, the machine should be operated by a button & manually controlled. It should be easily attachable and detachable from the table with minimal weight & dimensions 1x1 feet, thus occupying minimal space and weighing little. In addition to this, it should detect obstacles and stop; indicate when the task  is done.
