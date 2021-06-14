@@ -19,22 +19,22 @@ _**__**PROBLEM DEFINITION;**__**_
  |12| How efficiently do you want the machine to work?| => High efficiency to clean the table. | Objective.|
  |13| Do you want it to indicate the completion of work??| => Yes. | Function. |
 
-1. **List of objective**
+ **List of objective**
 1.  It should clean the table top.
-1.  Power should be provided from wall sockets.
-1.  The machine should be manually operated.
-1.  The machine should the work with high efficiency.
+2.  Power should be provided from wall sockets.
+3.  The machine should be manually operated.
+4.  The machine should the work with high efficiency.
 
-1. **List of functions**
+ **List of functions**
 1.  The machine should be fixed to the table and easily detachable.
-1.  The durability of wiping material should be 1 year.
-1.  It should feature obstacle detection.
-1.  The machine should feature dry cleaning.
+2.  The durability of wiping material should be 1 year.
+3.  It should feature obstacle detection.
+4.  The machine should feature dry cleaning.
 
-1. **List of constraints**
+ **List of constraints**
 1.  Cost of the machine should be less.
-1.  Dimension of the machine should be 1x1 feet.
-1.  The weight of the machine should be as less as possible.
+2.  Dimension of the machine should be 1x1 feet.
+3.  The weight of the machine should be as less as possible.
 
 **PROBLEM DEFINITION=>**
 
