@@ -26,8 +26,8 @@ _**__**PROBLEM DEFINITION;**__**_
 |4| The machine should the work with high efficiency.
 
 **List of functions**
- 1.The machine should be fixed to the table and easily detachable.
- 2.The durability of wiping material should be 1 year.
+|1| The machine should be fixed to the table and easily detachable.
+|2| 1. The durability of wiping material should be 1 year.
 |3| It should feature obstacle detection.
 |4| The machine should feature dry cleaning.
 
