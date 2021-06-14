@@ -31,7 +31,7 @@ _**__**PROBLEM DEFINITION;**__**_
 |3| It should feature obstacle detection.
 |4| The machine should feature dry cleaning.
 
-**List of constraints**
+**List of constraints=>**
 |1| Cost of the machine should be less.
 |2| Dimension of the machine should be 1x1 feet.
 |3| The weight of the machine should be as less as possible.
