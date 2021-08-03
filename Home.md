@@ -1,23 +1,6 @@
+# Welcome To The Repo-3 WikI
 
-
-***
-***
-
-
-
-_** Welcome To The Repo-3 WikI **_
+![371905140_MEET_ROBOT_400px](https://user-images.githubusercontent.com/83769052/127979531-811537c8-5ad6-480e-b380-628c41fbcc9a.gif)
 
 
 
-
-
-
-***
-***
-
-
-![Captures 7_27_2021 10_55_30 AM (2)](https://user-images.githubusercontent.com/77145832/127100344-9adc7013-d963-4902-9901-1cc36ad0fa72.png)
-
-
-***
-***
